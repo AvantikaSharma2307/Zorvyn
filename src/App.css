@@ -1,0 +1,43 @@
+/* Custom styles for Finance Dashboard */
+@import "tailwindcss";
+
+.App {
+  min-height: 100vh;
+}
+
+* {
+  transition-property: background-color, border-color, color;
+  transition-duration: 200ms;
+  transition-timing-function: ease-in-out;
+}
+
+
+button,
+a,
+[role="button"] {
+  transition-property: background-color, border-color, color, opacity;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: hsl(var(--muted));
+}
+
+::-webkit-scrollbar-thumb {
+  background: hsl(var(--border));
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: hsl(var(--muted-foreground));
+}
+
+
+.font-mono {
+  font-variant-numeric: tabular-nums;
+}

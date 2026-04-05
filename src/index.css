@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;600&family=IBM+Plex+Sans:wght@400;500&display=swap');
+
+@import "tailwindcss";
+
+
+:root {
+  --card: 0 0% 100%;
+  --border: 220 13% 91%;
+  --primary: 142 76% 36%;
+  --primary-foreground: 0 0% 100%;
+  --muted-foreground: 215 16% 47%;
+  --foreground: 222 84% 5%;
+  --chart-1: 145 60% 45%;
+  --chart-2: 11 70% 60%;
+  --chart-3: 220 70% 55%;
+  --chart-4: 280 65% 60%;
+}
+
+
+.dark {
+  --card: 222 84% 5%;
+  --border: 217 33% 17%;
+  --primary: 142 70% 45%;
+  --primary-foreground: 0 0% 100%;
+  --muted-foreground: 215 20% 65%;
+  --foreground: 210 40% 98%;
+    --chart-1: 145 70% 60%;
+  --chart-2: 11 80% 70%;
+  --chart-3: 220 80% 65%;
+  --chart-4: 280 75% 70%;
+}
+
+* {
+  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+
+html, body {
+  background-color: hsl(var(--card));
+  color: hsl(var(--foreground));
+}
+
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Work Sans', sans-serif;
+}
