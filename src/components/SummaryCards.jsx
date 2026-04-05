@@ -41,7 +41,7 @@ export const SummaryCards = () => {
               borderColor: "hsl(var(--border))",
             }}
           >
-            {/* TOP ROW */}
+            
             <div className="flex items-center justify-between mb-2 sm:mb-3">
               <span
                 className="text-[10px] sm:text-xs uppercase font-medium truncate"
@@ -56,7 +56,7 @@ export const SummaryCards = () => {
               />
             </div>
 
-            {/* VALUE */}
+          
             <p className="text-xl sm:text-2xl lg:text-3xl font-semibold tracking-tight truncate">
               ₹
               {card.value.toLocaleString("en-US", {

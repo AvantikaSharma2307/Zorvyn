@@ -55,7 +55,7 @@ export const Header = () => {
       {/* MAIN CONTAINER */}
       <div className="flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between">
 
-        {/* LEFT (Logo + Title) */}
+        {/* LEFT  */}
         <div className="flex items-center gap-3">
           <div
             className="w-10 h-10 rounded-md flex items-center justify-center flex-shrink-0"
@@ -77,7 +77,7 @@ export const Header = () => {
         {/* RIGHT SECTION */}
         <div className="flex flex-col gap-3 lg:flex-row lg:items-center lg:gap-4">
 
-          {/* ROW 1 (Mobile) → Role */}
+          {/*  */}
           <div className="flex items-center gap-2">
             <UserCircle className="w-4 h-4 text-muted-foreground" />
 
@@ -109,7 +109,7 @@ export const Header = () => {
             </span>
           </div>
 
-          {/* ROW 2 (Mobile) → Export */}
+          
           <div className="flex gap-2 flex-wrap">
             <button
               onClick={exportToCSV}
@@ -130,7 +130,7 @@ export const Header = () => {
             </button>
           </div>
 
-          {/* DARK MODE (always right side) */}
+          {/* DARK MODE*/}
           <button
             onClick={toggleDarkMode}
             className="p-2 rounded-md border self-start lg:self-auto"

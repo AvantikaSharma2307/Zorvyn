@@ -12,7 +12,7 @@ import { useFinance } from "../context/FinanceContext";
 export const SpendingBreakdown = () => {
   const { transactions } = useFinance();
 
-  // Prepare data
+
   const chartData = useMemo(() => {
     const map = {};
 
@@ -28,10 +28,10 @@ export const SpendingBreakdown = () => {
       .slice(0, 6);
   }, [transactions]);
 
-  // Total expense (for center)
+  
   const total = chartData.reduce((sum, item) => sum + item.value, 0);
 
-  // Theme-friendly colors
+  
   const COLORS = [
     "hsl(var(--primary))",
     "hsl(var(--accent))",

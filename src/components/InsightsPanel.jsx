@@ -106,7 +106,7 @@ export const InsightsPanel = () => {
                 borderColor: "hsl(var(--border))",
               }}
             >
-              {/* Icon box */}
+              {/* Icon  */}
               <div
                 className="p-2 rounded-md"
                 style={{
