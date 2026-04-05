@@ -1,18 +1,102 @@
-# React + Vite
+# 💰 Personal Finance Tracker
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and responsive **Personal Finance Tracker** built with React and Tailwind CSS.
+Easily manage your income and expenses with a clean UI and smooth user experience.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Features
 
-## React Compiler
+* ➕ Add, edit, and delete transactions
+* 📊 Track **income vs expenses**
+* 🗂️ Category-based organization
+* 📅 Date-wise transaction tracking
+* 💡 Clean modal-based UI for adding transactions
+* 🎨 Fully responsive design
+* ⚡ Fast and optimized with React hooks
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+---
 
-Note: This will impact Vite dev & build performances.
+## 🛠️ Tech Stack
 
-## Expanding the ESLint configuration
+* **Frontend:** React (Vite)
+* **Styling:** Tailwind CSS
+* **UI Components:** shadcn/ui
+* **State Management:** Context API
+* **Icons:** Lucide React
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 📂 Project Structure
+
+```
+src/
+│── components/
+│   ├── TransactionModal.jsx
+│   ├── Dashboard.jsx
+│   └── ...
+│
+│── context/
+│   └── FinanceContext.jsx
+│
+│── ui/
+│   ├── select.jsx
+│   ├── button.jsx
+│   └── ...
+│
+│── App.jsx
+│── main.jsx
+```
+
+---
+
+## ⚙️ Installation & Setup
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/AvantikaSharma2307/Zorvyn.git
+```
+
+### 2. Navigate to project folder
+
+```bash
+cd your-repo-name
+```
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Run development server
+
+```bash
+npm run dev
+```
+
+---
+
+## 📸 Screenshots
+
+![alt text](image.png)
+![alt text](image-1.png)
+---
+
+## 🤝 Contributing
+
+Contributions are welcome!
+Feel free to fork this repo and submit a PR.
+
+---
+
+## 👩‍💻 Author
+
+**Avantika Sharma**
+
+---
+
+## ⭐ Show your support
+
+If you like this project, give it a ⭐ on GitHub!
