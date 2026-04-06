@@ -58,7 +58,7 @@ export const BalanceTrendChart = () => {
           <YAxis
             tick={{ fill: 'hsl(var(--muted-foreground))' }}
             style={{ fontSize: '12px' }}
-            tickFormatter={(value) => `$${value.toLocaleString()}`}
+            tickFormatter={(value) => `₹${value.toLocaleString()}`}
           />
 
           <Tooltip
